@@ -1,16 +1,13 @@
-## Hi there 👋
+# 👋 Olá! Eu sou a Naílle
 
-<!--
-**NailleMedeiros/NailleMedeiros** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+* Técnica em Desenvolvimento de Sistemas - IFAM  
+* Graduanda em Análise e Desenvolvimento de Sistemas  
+📍 Manaus - AM  
 
-Here are some ideas to get you started:
+## 📚 Atualmente aprendendo
+- Desenvolvimento Web
+- Manutenção de Software
+- Banco de Dados 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Email: naillemaria@gmail.com
+
